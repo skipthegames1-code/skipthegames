@@ -16,8 +16,28 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Skipthegame.com Login to your account",
-  description: "Skipthegame.com is a platform that allows users to log in and access their accounts for gaming and related activities. Create an account or log in to manage your profile, track your progress, and enjoy a personalized gaming experience.",
+  title: "Log in to your Skipthegames.com account",
+  description: "Login to your account at Skipthegames. The world's largest listing of independent escorts, agency escorts and other adult service providers. Posts updated constantly. Skip the games. Get satisfaction.",
+  openGraph: {
+    title: "Log in to your Skipthegames.com account",
+    description:
+      "Login to your account at Skipthegames. The world's largest listing of independent escorts, agency escorts and other adult service providers. Posts updated constantly. Skip the games. Get satisfaction.",
+    
+    siteName: "Skipthegames",
+    type: "website",
+    locale: "en_US",
+  },
+
+  twitter: {
+    card: "summary",
+    title: "Log in to your Skipthegames.com account",
+    description: "Login to your account at Skipthegames. The world's largest listing of independent escorts, agency escorts and other adult service providers. Posts updated constantly. Skip the games. Get satisfaction.",
+  },
+
+  robots: {
+    index: true,
+    follow: true,
+  },
 };
 
 export default function RootLayout({
